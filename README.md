@@ -6,19 +6,15 @@ HubcapUI adds Hubcap controls directly to Steam without requiring a separate lau
 
 It lets you download, remove, and manage Lua files from the Steam Store and Library, displays your Hubcap usage, supports Multiplayer Mode, and can automatically organize Lua games into a Steam collection.
 
-## Latest release: v1.3.1
+## Latest release: v1.3.2
 
-Verified working on: Steam build 1794424036
+Startup and update checks verified on Steam build 1797911173.
 
-### What's new
+### HubcapTools update fixes
 
-- Added download progress for HubcapTools updates.
-- Downloaded HubcapTools installers now open automatically.
-
-### Fixes and improvements
-
-- Improved stats responsiveness during background update checks.
-- Improved HubcapTools update reliability with automatic retries.
+- Fixed an issue where closing Steam could also close the HubcapTools installer.
+- If the same update returns after **Close Steam to update**, Hubcap Settings now offers **Open installer** so you can finish the update manually.
+- HubcapUI checks for a verified copy of the installer in Downloads and the HubcapTools cache before downloading it again.
 
 ## Features
 
@@ -40,8 +36,6 @@ Verified working on: Steam build 1794424036
 - Review release changes and choose **Update Now** or **Later**.
 - Install future updates from HubcapUI.
 - No separate launcher or installer.
-
-Verified working on: Steam build 1794424036
 
 ## Requirements
 
